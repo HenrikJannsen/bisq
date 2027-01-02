@@ -3,6 +3,7 @@
  - [CONTRIBUTING.md](../CONTRIBUTING.md): Understand Bisq's contribution and compensation guidelines
  - [build.md](build.md): Build and run Bisq at the command line
  - [specifications](specifications/README.md): Authoritative domain behaviour and invariants
+ - [Security advisories](security-advisories.md) for users and signers
  - [dependency-signature-report.md](dependency-signature-report.md): Dependency PGP signature verification status
  - [release-checklist.md](release-checklist.md): Complete task list for a release: version, bundled data
   files, build, signatures, publication, activation heights
